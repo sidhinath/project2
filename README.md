@@ -1,4 +1,4 @@
 # new project
 
 this project is create in local system
-thanks
+thanks for this project
