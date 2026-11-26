@@ -1,15 +1,3 @@
-# new project
-
-this project is create in local system.
-
-and created by sidhinath kumar.
-
-thanks for this project.
-
-this work is very easily.
-
-i am very happy to share my new project.
-
 ## 🚀 My Journey
 
 This was the very first website I ever built. I made it during my first year of college, when web development was still something completely new to me. I had just started learning HTML, CSS, and JavaScript, and I remember figuring things out one tag, one style rule, and one small script at a time. There was no framework, no deployment pipeline, and no clever architecture — just a simple idea and a lot of curiosity about how websites actually work.
