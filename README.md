@@ -2,7 +2,7 @@
 
 A simple static landing webpage built with HTML and CSS, featuring a hero section, navigation bar, and a login form UI with a dark theme and orange accent styling.
 
-![Project Preview](./preview.svg)
+Screenshot (83).png
 
 ## About This Project
 
