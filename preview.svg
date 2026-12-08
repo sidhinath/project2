@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Web Design &amp; Development Course landing page preview">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1410"/>
+      <stop offset="45%" stop-color="#0f0d0b"/>
+      <stop offset="100%" stop-color="#14110f"/>
+    </linearGradient>
+    <linearGradient id="heroPhoto" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a3728"/>
+      <stop offset="35%" stop-color="#2a211b"/>
+      <stop offset="100%" stop-color="#151210"/>
+    </linearGradient>
+    <linearGradient id="overlay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(0,0,0,0.45)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.72)"/>
+    </linearGradient>
+    <linearGradient id="orangeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8c00" stop-opacity="0.0"/>
+      <stop offset="50%" stop-color="#ff8c00" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ff8c00" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-8%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="subtleGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.015)" stroke-width="1"/>
+    </pattern>
+    <clipPath id="browserClip">
+      <rect x="120" y="110" width="1360" height="700" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#subtleGrid)"/>
+
+  <!-- Ambient glows -->
+  <ellipse cx="430" cy="260" rx="420" ry="220" fill="#ff8c00" fill-opacity="0.07"/>
+  <ellipse cx="1250" cy="620" rx="320" ry="180" fill="#ff8c00" fill-opacity="0.06"/>
+  <ellipse cx="800" cy="840" rx="700" ry="90" fill="#000" fill-opacity="0.35"/>
+
+  <!-- Decorative top label -->
+  <text x="800" y="72" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#b8aea6" text-anchor="middle" letter-spacing="6">PORTFOLIO PROJECT PREVIEW</text>
+  <rect x="640" y="84" width="320" height="2" rx="1" fill="url(#orangeGlow)"/>
+
+  <!-- Browser window -->
+  <g filter="url(#shadow)">
+    <rect x="120" y="110" width="1360" height="700" rx="18" fill="#1b1816" stroke="rgba(255,255,255,0.08)" stroke-width="1.2"/>
+  </g>
+
+  <!-- Browser top bar -->
+  <g clip-path="url(#browserClip)">
+    <rect x="120" y="110" width="1360" height="46" fill="#1f1b18"/>
+    <line x1="120" y1="156" x2="1480" y2="156" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <circle cx="148" cy="133" r="6.5" fill="#ff5f57"/>
+    <circle cx="170" cy="133" r="6.5" fill="#febc2e"/>
+    <circle cx="192" cy="133" r="6.5" fill="#28c840"/>
+    <rect x="560" y="121" width="480" height="24" rx="12" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.06)"/>
+    <text x="800" y="137" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#8f8780" text-anchor="middle">web-design-course-landing-page</text>
+
+    <!-- Hero / page area -->
+    <g transform="translate(120,156)">
+      <!-- Hero background (stylized scenic dark photo) -->
+      <rect x="0" y="0" width="1360" height="654" fill="url(#heroPhoto)"/>
+      <!-- Decorative landscape shapes to suggest the scenic background image -->
+      <path d="M0 430 L120 360 L260 410 L420 300 L620 390 L760 280 L940 360 L1120 250 L1280 340 L1360 300 L1360 654 L0 654 Z" fill="#1a1512" fill-opacity="0.65"/>
+      <path d="M0 500 L160 450 L320 500 L520 420 L700 500 L900 430 L1080 500 L1260 440 L1360 470 L1360 654 L0 654 Z" fill="#120f0d" fill-opacity="0.75"/>
+      <circle cx="980" cy="160" r="70" fill="#ffb36a" fill-opacity="0.06"/>
+      <path d="M760 120 L900 260 L620 260 Z" fill="#2d241d" fill-opacity="0.45"/>
+      <path d="M980 150 L1140 320 L820 320 Z" fill="#251d18" fill-opacity="0.45"/>
+      <!-- tree silhouettes -->
+      <g fill="#0d0b09" fill-opacity="0.55">
+        <path d="M90 520 L130 420 L170 520 Z"/>
+        <rect x="124" y="500" width="12" height="60"/>
+        <path d="M1180 540 L1235 410 L1290 540 Z"/>
+        <rect x="1228" y="520" width="14" height="70"/>
+        <path d="M1260 560 L1305 450 L1350 560 Z"/>
+        <rect x="1298" y="545" width="12" height="55"/>
+      </g>
+      <!-- Dark overlay -->
+      <rect x="0" y="0" width="1360" height="654" fill="url(#overlay)"/>
+
+      <!-- Navbar -->
+      <text x="70" y="62" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="34" fill="#ff8c00" font-weight="700" letter-spacing="1">KRISHNA</text>
+      <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f2f2f2" font-weight="700" letter-spacing="0.5">
+        <text x="360" y="58">HOME</text>
+        <text x="445" y="58">ABOUT</text>
+        <text x="540" y="58">SERVICE</text>
+        <text x="645" y="58">DESIGN</text>
+        <text x="745" y="58">CONTACT</text>
+      </g>
+      <!-- Search -->
+      <g>
+        <rect x="980" y="34" width="200" height="40" fill="rgba(0,0,0,0.15)" stroke="#ff8c00" stroke-width="1.5"/>
+        <text x="996" y="59" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#d8d2cc">Type To text</text>
+        <rect x="1180" y="34" width="100" height="40" fill="#ff8c00"/>
+        <text x="1230" y="59" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">Search</text>
+      </g>
+
+      <!-- Hero left content -->
+      <g>
+        <text x="70" y="210" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#ffffff" font-weight="700">Web Design &amp;</text>
+        <text x="70" y="292" font-family="Georgia, 'Times New Roman', serif" font-size="82" fill="#ff8c00" font-weight="700">Development</text>
+        <text x="70" y="368" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#ffffff" font-weight="700">Course</text>
+
+        <text x="72" y="420" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#d9d4cf" letter-spacing="0.3">Learn the fundamentals of web design and development with a simple,</text>
+        <text x="72" y="446" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#d9d4cf" letter-spacing="0.3">hands-on course built for beginners. Start creating clean, real webpages</text>
+        <text x="72" y="472" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#d9d4cf" letter-spacing="0.3">with HTML and CSS from the ground up.</text>
+
+        <!-- CTA button -->
+        <g filter="url(#softShadow)">
+          <rect x="72" y="505" width="170" height="48" rx="10" fill="#ff8c00"/>
+        </g>
+        <text x="157" y="536" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1a1208" text-anchor="middle" font-weight="500">JOIN US</text>
+      </g>
+
+      <!-- Login card -->
+      <g transform="translate(930, 150)" filter="url(#softShadow)">
+        <rect x="0" y="0" width="320" height="390" rx="14" fill="rgba(0,0,0,0.72)" stroke="rgba(255,255,255,0.08)"/>
+        <!-- inner subtle top highlight -->
+        <rect x="1" y="1" width="318" height="60" rx="14" fill="rgba(255,255,255,0.02)"/>
+        
+        <!-- Login Here pill -->
+        <rect x="45" y="28" width="230" height="46" rx="10" fill="#ffffff"/>
+        <text x="160" y="58" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#ff8c00" text-anchor="middle" font-weight="700">Login Here</text>
+
+        <!-- Email field -->
+        <text x="40" y="128" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#d7d2cd">Enter Email Here</text>
+        <line x1="40" y1="145" x2="280" y2="145" stroke="#ff8c00" stroke-width="1.5"/>
+
+        <!-- Password field -->
+        <text x="40" y="198" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#d7d2cd">Enter Password Here</text>
+        <line x1="40" y1="215" x2="280" y2="215" stroke="#ff8c00" stroke-width="1.5"/>
+
+        <!-- Login button -->
+        <rect x="40" y="250" width="240" height="48" rx="10" fill="#ff8c00"/>
+        <text x="160" y="281" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1a1208" text-anchor="middle" font-weight="700">Login</text>
+
+        <!-- Sign up text -->
+        <text x="160" y="332" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f0ece8" text-anchor="middle">Don't have an account?</text>
+        <text x="132" y="353" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#ff8c00" text-anchor="middle">Sign up</text>
+        <text x="188" y="353" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f0ece8" text-anchor="middle"> here</text>
+
+        <!-- Log in with -->
+        <text x="160" y="382" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#d8d3ce" text-anchor="middle">Log in with</text>
+      </g>
+
+      <!-- Small social icon under card (facebook-like) -->
+      <g transform="translate(1075, 548)">
+        <circle cx="15" cy="15" r="16" fill="none" stroke="rgba(255,255,255,0.0)"/>
+        <text x="15" y="22" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="700">f</text>
+      </g>
+
+      <!-- subtle orange accent line near bottom -->
+      <rect x="0" y="650" width="1360" height="4" fill="url(#orangeGlow)" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- Footer caption -->
+  <text x="800" y="858" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8a827b" text-anchor="middle" letter-spacing="2">HTML • CSS • DARK UI LANDING PAGE</text>
+</svg>
